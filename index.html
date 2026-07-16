@@ -165,38 +165,6 @@
   </div>
 </section>
 
-<!-- EDUCATION -->
-<section id="education" class="reveal">
-  <div class="section-label">03 / Education</div>
-  <h2>Where I studied. 🎓</h2>
-
-  <div class="exp">
-    <div class="exp-date">August 2024 — January 2026</div>
-    <div>
-      <div class="exp-role">Master of Science in Computer Science and Engineering</div>
-      <div class="exp-company">University at Buffalo</div>
-      <div class="exp-desc">GPA: 3.6 / 4.0</div>
-      <div class="exp-coursework">
-        <span class="coursework-label">Relevant Coursework</span>
-        Introduction to Machine Learning, Deep Learning, Introduction to Pattern Recognition, Data Models and Query Languages, Algorithm Analysis and Design, Data Intensive Computing, Operating Systems, Computer Security, Computer Vision and Image Processing, MS Project Development
-      </div>
-    </div>
-  </div>
-
-  <div class="exp">
-    <div class="exp-date">August 2018 — May 2022</div>
-    <div>
-      <div class="exp-role">Bachelor of Engineering in Electronics and Telecommunication Engineering</div>
-      <div class="exp-company">Don Bosco Institute of Technology, Mumbai</div>
-      <div class="exp-desc">CGPA: 8.94 / 10</div>
-      <div class="exp-coursework">
-        <span class="coursework-label">Relevant Coursework</span>
-        Structured Programming Approach, OOP using JAVA Laboratory, Database Management System, Big Data Analytics
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- WORK EXPERIENCE -->
 <section id="work" class="reveal">
   <div class="section-label">04 / Work Experience</div>
@@ -208,9 +176,9 @@
       <div class="exp-role">ML/AI Engineering Intern</div>
       <div class="exp-company">FourSteps Solutions · Fremont, California</div>
       <ul class="exp-list">
-        <li>Identified and resolved a production RBAC vulnerability in a FastAPI backend, redesigning the permission architecture to enforce least-privilege access across roles and closing a billing data exposure risk.</li>
-        <li>Proposed and shipped a permission layer during code review that separated internal analytics from customer-facing access, preventing a potential data leak in a live PostgreSQL backed system.</li>
-        <li>Built a pytest suite verifying the full permission matrix against live SQLAlchemy models, traced request flow across multiple Python services to identify authorization gaps, and documented secure access patterns for future backend changes.</li>
+        <li>Prevented silent model degradation by diagnosing a flawed data pipeline producing misleading validation results, correcting the defect to improve model accuracy by approximately 38 percentage points, and identifying the same issue in a second model before it caused downstream impact.</li>
+        <li>Audited a few data generation scripts across 3 fix cycles, uncovered feature leakage that was artificially inflating model accuracy, and corrected the sampling logic with more realistic negative examples to restore reliable evaluation.</li>
+        <li>Identified a role-based access-control flaw in FastAPI services that exposed billing data to unauthorized roles, redesigned the permission logic, and added 11 pytest cases covering 6 roles and 3 protected API areas.</li>
       </ul>
     </div>
   </div>
@@ -221,9 +189,9 @@
       <div class="exp-role">Software Development Intern</div>
       <div class="exp-company">Bluebird AI · San Ramon, California</div>
       <ul class="exp-list">
-        <li>Delivered a production voice assistant from scratch as sole backend engineer, integrating Google Speech-to-Text and Gemini LLM across voice and text input, LLM routing, database retrieval, and plain language response generation.</li>
-        <li>Designed a hybrid LLM routing layer handling common queries through predefined templates and open ended queries through controlled fallback logic, driving out of context response rate from 1 in 6 queries to near zero.</li>
-        <li>Cut average response latency by approximately 30% measured via log timing by rearchitecting API concurrency, restructuring inference execution, and deploying behind Nginx to sustain throughput under real load.</li>
+        <li>Owned the backend architecture for a voice-enabled dealership analytics platform end to end, building FastAPI services integrating Google Speech-to-Text, Gemini 2.5 Flash, and MySQL retrieval across 10 dealership roles.</li>
+        <li>Eliminated unrestricted LLM-generated SQL by designing a controlled classification architecture across 30 approved query types, cutting out-of-context responses from roughly 1 in 6 to near zero.</li>
+        <li>Cut average response latency by approximately 30% by rearchitecting concurrency and inference flow, implementing JWT-based role authorization, and deploying the backend on a Linux VM behind NGINX.</li>
       </ul>
     </div>
   </div>
@@ -234,9 +202,9 @@
       <div class="exp-role">Assistant System Engineer</div>
       <div class="exp-company">Tata Consultancy Services Ltd · Mumbai, Maharashtra, India</div>
       <ul class="exp-list">
-        <li>Contributed to a 15% team-wide gain in order processing efficiency by analyzing SQL data patterns and workflow bottlenecks across a Siebel CRM serving 3,000+ users.</li>
-        <li>Built and configured CRM workflows, applets, and field level validations for order processing and billing flows, translating business requirements into backend logic and UI updates.</li>
-        <li>Maintained system availability by diagnosing failed workflows, recovering stuck transactions, and resolving backend issues across order and billing systems.</li>
+        <li>Maintained core order-processing and billing operations by developing and supporting 7+ Siebel CRM workflows for a telecom provider serving 35M+ subscribers.</li>
+        <li>Drove a 15% improvement in order-processing efficiency by analyzing SQL records and Siebel workflows to resolve bottlenecks across a CRM used by 3,000+ users, ensuring 99.99% uptime.</li>
+        <li>Restored normal processing on production tickets within one business day by tracing stuck transactions and billing anomalies across SQL records, application logs, and workflows.</li>
       </ul>
     </div>
   </div>
