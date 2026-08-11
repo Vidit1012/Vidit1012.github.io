@@ -1,6 +1,6 @@
 # vidit1012.github.io
 
-Personal portfolio website for **Vidit Rajesh Prabhu** — AI & ML Engineer.
+Personal portfolio website for **Vidit Rajesh Prabhu** — AI Software Engineer.
 
 🔗 **Live Site:** [vidit1012.github.io](https://vidit1012.github.io/)
 
