@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Vidit Rajesh Prabhu — AI & ML Engineer</title>
+<title>Vidit Rajesh Prabhu - AI Software Engineer</title>
 <meta name="description" content="Portfolio of Vidit Rajesh Prabhu" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -58,7 +58,7 @@
       <span class="typewriter-prefix">$ </span><span class="typewriter-text" id="typewriter"></span><span class="cursor-blink"></span>
     </div>
     <p class="hero-desc">
-      👋 A passionate tech enthusiast exploring the worlds of <strong style="color:var(--text)">AI, Machine Learning, and Software Engineering</strong>. I enjoy solving real world problems by extracting insights from complex datasets and building scalable, impactful solutions.
+      👋 I build <strong style="color:var(--text)">LLM applications, AI agents, and the evaluation and backend systems behind them</strong>. Currently a Software Engineer at FourSteps Solutions, with an MS in Computer Science and Engineering from the University at Buffalo.
     </p>
     <div class="hero-meta">
       <div>📍 <span>Santa Clara, CA</span></div>
@@ -80,10 +80,10 @@
     <div class="section-label">01 / About Me</div>
     <h2>A bit about me. 🚀</h2>
     <p>
-      I am an <strong>AI Software Engineer</strong> with experience building <strong>production grade intelligent systems</strong> end to end, from model development to backend deployment. I enjoy solving real world problems where <strong>machine learning is the core of the solution</strong>, not an afterthought.
+      I am an <strong>AI Software Engineer</strong> with over two years of industry experience. At FourSteps Solutions, I build the <strong>evaluation systems that decide when our financial reconciliation models are ready to ship</strong>, and I catch data problems before they skew results.
     </p>
     <p>
-      My work spans the full lifecycle of ML applications including <strong>agentic pipelines, LLM integration, RAG systems, real time inference</strong>, and scalable backend services. I bring a strong engineering foundation alongside hands on experience in <strong>deep learning, computer vision, and model deployment</strong> across both internships and independent projects.
+      I work on <strong>LLM applications, AI agents, RAG pipelines, and model evaluation</strong>, along with the backend services that run them. I have shipped an LLM backend in an internship, built agents with tool calling, and built distributed systems in Python and Go. I like products where <strong>AI is the core of what they do</strong>.
     </p>
   </section>
 
@@ -115,9 +115,12 @@
         <div class="chip">Pandas</div>
         <div class="chip">OpenCV</div>
         <div class="chip">LLMs</div>
+        <div class="chip">AI Agents</div>
+        <div class="chip">MCP</div>
         <div class="chip">RAG</div>
         <div class="chip">LangGraph</div>
         <div class="chip">LlamaIndex</div>
+        <div class="chip">Model Evaluation</div>
         <div class="chip">MLflow</div>
         <div class="chip">Vector Databases</div>
       </div>
@@ -127,7 +130,9 @@
       <div class="skill-chips">
         <div class="chip">FastAPI</div>
         <div class="chip">Flask</div>
-        <div class="chip">Node.js</div>
+        <div class="chip">Nxet.js</div>
+        <div class="chip">Protobuf</div>
+        <div class="chip">Elasticsearch</div>
         <div class="chip">REST APIs</div>
         <div class="chip">gRPC</div>
         <div class="chip">Apache Kafka</div>
@@ -154,15 +159,42 @@
         <div class="chip">CI/CD</div>
         <div class="chip">Linux</div>
         <div class="chip">Apache Kafka</div>
-        <div class="chip">Apache Spark</div>
+        <div class="chip">pytest</div>
       </div>
     </div>
     <div class="skill-group" data-hover>
       <div class="skill-group-title">Cloud</div>
       <div class="skill-chips">
         <div class="chip">AWS EC2</div>
-        <div class="chip">AWS RDS</div>
+        <div class="chip">AWS S3</div>
+        <div class="chip">Google Cloud</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+  <div class="section-label">03 / Education</div>
+  <h2>Where I studied. 🎓</h2>
+  <div class="exp">
+    <div class="exp-date">2024 — 2026</div>
+    <div>
+      <div class="exp-role">MS in Computer Science and Engineering</div>
+      <div class="exp-company">University at Buffalo · GPA 3.6/4.0</div>
+      <ul class="exp-list">
+        <li>Coursework: Machine Learning, Deep Learning, Pattern Recognition, Algorithms, Operating Systems, Data Intensive Computing, Computer Security</li>
+      </ul>
+    </div>
+  </div>
+  <div class="exp">
+    <div class="exp-date">2018 — 2022</div>
+    <div>
+      <div class="exp-role">BE in Electronics and Telecommunication Engineering</div>
+      <div class="exp-company">Don Bosco Institute of Technology, Mumbai · GPA 3.6/4.0</div>
+      <ul class="exp-list">
+        <li>Coursework: Database Management System, Computer Networks, Big Data Analytics, Image Processing and Machine Vision, OOP using Java, C Programming, Data Compression and Encryption, Microprocessors and Peripherals Interfacing, Digital System Design</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -178,9 +210,9 @@
       <div class="exp-role">Software Engineer</div>
       <div class="exp-company">FourSteps Solutions · Fremont, California</div>
       <ul class="exp-list">
-        <li>
-          Improved ML pipeline reliability by building a Python and PostgreSQL data extraction and labeling pipeline and running a human-in-the-loop evaluation, identifying a structural limitation before implementation.
-        </li>
+        <li>Built the release gate that decides when financial reconciliation models are ready to ship, requiring a 0.03+ F1 gain over rule baselines and a 95% bootstrap confidence interval above zero across 300+ held out test groups.</li>
+        <li>Built a reproducible Python and PostgreSQL evaluation pipeline with seeded synthetic data, group level hash splits, and leakage scans, giving zero overlap between training and test data.</li>
+        <li>Ran a 300 pair blind human review that uncovered a currency fallback bug and raised reviewer agreement from about 70% to over 90%.</li>
       </ul>
     </div>
   </div>
@@ -191,12 +223,8 @@
       <div class="exp-role">ML/AI Engineering Intern</div>
       <div class="exp-company">FourSteps Solutions · Fremont, California</div>
       <ul class="exp-list">
-        <li>
-          Improved model accuracy by approximately 38 percentage points by diagnosing and correcting data-generation and evaluation issues across multiple ML pipelines.
-        </li>
-        <li>
-          Audited data-generation scripts across 3 validation cycles and corrected sampling logic to improve evaluation reliability and prevent inaccurate model performance estimates.
-        </li>
+        <li>Trained 6 pairwise match classifiers (random forests and gradient boosted trees) behind a validation gate that generates model cards with full data lineage.</li>
+        <li>Caught a label leakage risk before training and added an automated guard, saving 2 models from meaningless results.</li>
         <li>
           Strengthened RBAC controls in a FastAPI and PostgreSQL backend, redesigned permission logic, and added 11 pytest cases against SQLAlchemy models covering 6 roles and 3 protected API areas.
         </li>
@@ -210,15 +238,9 @@
       <div class="exp-role">Software Development Intern</div>
       <div class="exp-company">Bluebird AI · San Ramon, California</div>
       <ul class="exp-list">
-        <li>
-          Owned backend architecture for a voice-enabled dealership analytics platform, building FastAPI services integrating Google Speech-to-Text, Gemini 2.5 Flash, and MySQL across 10 dealership roles.
-        </li>
-        <li>
-          Replaced unrestricted LLM generated SQL with a controlled classification architecture across 30 approved query types, cutting out-of-context responses from roughly 1 in 6 to near zero.
-        </li>
-        <li>
-          Cut average response latency by 30% through concurrency and inference-flow improvements, deploying the backend on a Linux VM behind NGINX with JWT-based role authorization.
-        </li>
+        <li>Built FastAPI backend services for a voice enabled dealership analytics platform, integrating Google Speech to Text, Gemini, and MySQL, and designed the database schema.</li>
+        <li>Brought out of context answers down from about 1 in 6 to near zero by validating inputs and routing common questions to 30 supported query types, while unusual questions still go to LLM generated SQL.</li>
+        <li>Cut average response latency by 30% through async request handling and NGINX tuning, deploying with Docker on a Google Cloud Linux VM.</li>
       </ul>
     </div>
   </div>
@@ -229,15 +251,9 @@
       <div class="exp-role">Assistant System Engineer</div>
       <div class="exp-company">Tata Consultancy Services Ltd · Mumbai, India</div>
       <ul class="exp-list">
-        <li>
-          Developed and maintained 7+ Siebel CRM workflows supporting order processing and billing for a large enterprise telecom provider.
-        </li>
-        <li>
-          Improved order-processing efficiency by approximately 15% by resolving SQL and workflow bottlenecks across a CRM used by 3,000+ internal users in a 99.99% uptime production environment.
-        </li>
-        <li>
-          Resolved production tickets within one business day by tracing stuck transactions and billing anomalies across SQL records, application logs, and Siebel workflows.
-        </li>
+        <li>Developed and maintained 7+ Siebel CRM workflows for order processing and billing at a large telecom client, used by 3,000+ people.</li>
+        <li>Made order processing about 15% faster by resolving Oracle SQL and workflow bottlenecks.</li>
+        <li>Gathered requirements in client workshops, and resolved production issues by tracing stuck transactions across SQL records, application logs, and Siebel workflows.</li>
       </ul>
     </div>
   </div>
@@ -271,7 +287,7 @@
       <div class="project-num">002</div>
       <div>
         <div class="project-title">Distributed In Memory Cache System</div>
-        <div class="project-desc">Production grade distributed cache built from scratch with consistent hashing, write replication, and automatic failover across 3 nodes.</div>
+        <div class="project-desc">Distributed cache built from scratch with consistent hashing, write replication, and automatic failover across 3 nodes.</div>
         <div class="project-tech"><span>Python</span><span>Consistent Hashing</span><span>TCP Sockets</span><span>Threading</span><span>Pytest</span></div>
       </div>
       <div class="project-arrow">↗</div>
@@ -315,8 +331,7 @@
       <div class="project-details">
         <div class="project-details-inner">
           <p>Built a containerized Flask orchestration service integrating multiple ML models for unified inference on private GPU-backed infrastructure. Designed a SAM2-based computer vision module for automated roof boundary detection, surface area estimation, and cost calculation.</p>
-          <p>Also implemented a BART-based text summarization component as part of the multi-model AI workflow, enabling structured summarization of model outputs. Cut manual document processing effort by 40% and delivered cost estimates within a 10% margin.</p>
-          <div class="project-links">
+          <p>Also implemented a BART-based text summarization component, and served SAM2 and BART concurrently on one shared NVIDIA GPU using MPS. Cut manual document processing effort by about 40% and delivered roof estimates within a 10% margin, with weekly demos to the client.</p>
             <a href="https://github.com/Vidit1012/Clairvoyix" data-hover>github →</a>
           </div>
         </div>
@@ -326,16 +341,15 @@
       <div class="project-num">005</div>
       <div>
         <div class="project-title">Log Aggregation Service</div>
-        <div class="project-desc">Real-time log aggregation pipeline in Go with gRPC ingestion, Kafka message queue, Prometheus observability, and Kubernetes deployment.</div>
-        <div class="project-tech"><span>Go</span><span>gRPC</span><span>Apache Kafka</span><span>Kubernetes</span><span>Prometheus</span><span>Docker</span></div>
+        <div class="project-desc">Log pipeline in Go with gRPC ingestion, Kafka, Elasticsearch search, and a Python MCP server that lets AI agents like Claude Code query the logs.</div>
+        <div class="project-tech"><span>Go</span><span>gRPC</span><span>Apache Kafka</span><span>Elasticsearch</span><span>Python</span><span>MCP</span><span>Kubernetes</span><span>Prometheus</span><span>Docker</span></div>
       </div>
       <div class="project-arrow">↗</div>
       <div class="project-details">
         <div class="project-details-inner">
-          <p>Built a gRPC server that accepts log entries from clients with service name, log level, message, and timestamp fields, publishing each entry to a Kafka topic for async processing.</p>
-          <p>Implemented a Kafka consumer with an in-memory store supporting filtering by service and level, exposed via a REST query API. Prometheus metrics track logs received per second and processing latency at p50, p95, and p99.</p>
-          <p>Deployed all services on Kubernetes using minikube with separate deployments for the gRPC server, consumer, and REST API. Benchmarked at <strong>3,178 req/s</strong> throughput with <strong>14.2ms</strong> median latency and <strong>zero errors</strong> across <strong>10,000</strong> concurrent requests.</p>
-          <div class="project-links">
+          <p>Implemented Kafka consumers for an in memory store with a REST query API, and an Elasticsearch indexer for full text search. The indexer retries failed writes and commits Kafka offsets only after a successful write, so logs are not lost when Elasticsearch is down. Prometheus metrics track logs received and processing latency at p50, p95, and p99.</p>
+          <p>Added a read only MCP server in Python that lets AI agents search logs, get error counts per service, and pull recent errors, with input validation and 5 second timeouts.</p>
+          <p>Deployed the core services on Kubernetes using minikube. Benchmarked the full stack at <strong>3,486 req/s</strong> with <strong>13.7ms</strong> median latency and <strong>zero errors</strong> across <strong>10,000</strong> requests in a local load test.</p>
             <a href="https://github.com/Vidit1012/log-aggregator" data-hover>github →</a>
           </div>
         </div>
@@ -443,7 +457,7 @@
       <div class="project-details">
         <div class="project-details-inner">
           <p>Collected and preprocessed paired chest X-ray images and diagnostic reports from the IU Chest X-ray dataset. Implemented an attention-based encoder-decoder architecture leveraging CheXNet features to generate textual medical reports.</p>
-          <p>Evaluated performance using standard NLP metrics (BLEU, ROUGE, METEOR) and compared results against baseline models to demonstrate the effectiveness of the attention mechanism in improving report generation quality.</p>
+          <p>Built as a team of 4 on <strong>7,471</strong> images. The attention model raised ROUGE-L from <strong>0.166 to 0.391</strong> and BLEU-4 from <strong>0.127 to 0.259</strong> over the baseline, also measured with METEOR.</p>
           <div class="project-links">
             <a href="https://github.com/Vidit1012/Medical-Report-Generation-Using-Chest-X-Ray" data-hover>github →</a>
           </div>
