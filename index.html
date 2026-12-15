@@ -225,9 +225,7 @@
       <ul class="exp-list">
         <li>Trained 6 pairwise match classifiers (random forests and gradient boosted trees) behind a validation gate that generates model cards with full data lineage.</li>
         <li>Caught a label leakage risk before training and added an automated guard, saving 2 models from meaningless results.</li>
-        <li>
-          Strengthened RBAC controls in a FastAPI and PostgreSQL backend, redesigned permission logic, and added 11 pytest cases against SQLAlchemy models covering 6 roles and 3 protected API areas.
-        </li>
+        <li>Closed a billing access gap by redesigning role based access control in a FastAPI and PostgreSQL backend, backed by 11 pytest cases against SQLAlchemy models covering 6 roles and 3 protected API areas.</li>
       </ul>
     </div>
   </div>
@@ -332,6 +330,7 @@
         <div class="project-details-inner">
           <p>Built a containerized Flask orchestration service integrating multiple ML models for unified inference on private GPU-backed infrastructure. Designed a SAM2-based computer vision module for automated roof boundary detection, surface area estimation, and cost calculation.</p>
           <p>Also implemented a BART-based text summarization component, and served SAM2 and BART concurrently on one shared NVIDIA GPU using MPS. Cut manual document processing effort by about 40% and delivered roof estimates within a 10% margin, with weekly demos to the client.</p>
+          <div class="project-links"></div>
             <a href="https://github.com/Vidit1012/Clairvoyix" data-hover>github →</a>
           </div>
         </div>
@@ -350,6 +349,7 @@
           <p>Implemented Kafka consumers for an in memory store with a REST query API, and an Elasticsearch indexer for full text search. The indexer retries failed writes and commits Kafka offsets only after a successful write, so logs are not lost when Elasticsearch is down. Prometheus metrics track logs received and processing latency at p50, p95, and p99.</p>
           <p>Added a read only MCP server in Python that lets AI agents search logs, get error counts per service, and pull recent errors, with input validation and 5 second timeouts.</p>
           <p>Deployed the core services on Kubernetes using minikube. Benchmarked the full stack at <strong>3,486 req/s</strong> with <strong>13.7ms</strong> median latency and <strong>zero errors</strong> across <strong>10,000</strong> requests in a local load test.</p>
+          <div class="project-links"></div>  
             <a href="https://github.com/Vidit1012/log-aggregator" data-hover>github →</a>
           </div>
         </div>
